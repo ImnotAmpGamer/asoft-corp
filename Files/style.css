@@ -6,6 +6,10 @@
     border-radius: 15px;
     float: none;
 }
+.navbarMid {
+    margin-left: 42%;
+    width: 15.5%;
+}
 .navBtn {
     margin-left: 0.5%;
     margin-right: 0.5%;
