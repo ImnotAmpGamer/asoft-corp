@@ -1,18 +1,29 @@
 .navbar {
     background-color: navy;
-    width: 95%;
-    height: 10%;
+    width: 100%;
+    height: 47px;
     border: 1px solid navy;
     border-radius: 15px;
     float: none;
 }
-.navBtn {
+.naBtn {
+    margin-left: 0.5%;
     margin-right: 0.5%;
     padding: 9.5px;
-    float: right;
+    background-color: aqua;
+    border: 1px solid aqua;
+    border-radius: 5px;
+    box-shadow: 0 10px rgb(0, 172, 172);
+}
+.navBtn:hover {
+    background-color: whitesmoke;
+    border: 1px solid whitesmoke;
+    box-shadow: 0 10px rgb(150, 150, 150);
+}
+.navBtn:active {
+    box-shadow: none;
+    transform: translateY(10px);
 }
 .logo {
-    width: 5%;
-    height: 2.5%;
-    float: left;
+    margin-left: 21.5%;
 }
